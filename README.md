@@ -16,6 +16,16 @@ I've spent 10+ years building and modernizing enterprise software in banking, he
 
 **OmniScreener.** A crypto analysis and paper-trading research platform. It pulls Coinbase market data and technical indicators, runs ML-assisted analysis, and tracks experiments so I can check how its calls actually turned out.
 
+## Featured agent skills, CLIs & MCP servers
+
+Zero-install tools and drop-in guardrails for AI coding agents and production deployments:
+
+| Project | Install / Run | What it does |
+|---|---|---|
+| [production-skills](https://github.com/adamblansett/production-skills) | `npx skills add adamblansett/production-skills` | Drop-in Agent Skills for Supabase RLS, Stripe webhook idempotency, zero-downtime SQL migrations, LLM sizing, and verification gates |
+| [vibe-audit](https://github.com/adamblansett/vibe-audit) | `npx github:adamblansett/vibe-audit` | Zero-dep CLI & MCP server scanning Next.js, Vite, Supabase, and Stripe repos across 18 deterministic checks in `< 2s` |
+| [llm-infra-calc](https://github.com/adamblansett/llm-infra-calc) | `npx github:adamblansett/llm-infra-calc vram` | Open pricing/GPU registry, CLI & MCP server for LLM VRAM + KV-cache sizing, API break-even, and `pgvector` HNSW RAM |
+
 ## Free interactive engineering tools
 
 Client-side diagnostic and infrastructure calculators at [adamblansett.com/tools](https://adamblansett.com/tools/) (no signup or email gate):
