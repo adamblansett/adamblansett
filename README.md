@@ -4,7 +4,7 @@
 
 I've spent 10+ years building and modernizing enterprise software in banking, healthcare, aviation, logistics, and market research. These days I build my own products and run AI systems on open-source models I host myself.
 
-[Website](https://adamblansett.com) · [Blog](https://adamblansett.com/blog/) · [LinkedIn](https://linkedin.com/in/adamblansett) · [X](https://x.com/AdamBlansett) · [Email](mailto:Adam.Blansett@gmail.com)
+[Website](https://adamblansett.com) · [Free AI/GPU Tools](https://adamblansett.com/tools/) · [App Rescue](https://adamblansett.com/rescue/) · [48-Hr Audit](https://adamblansett.com/audit/) · [Blog](https://adamblansett.com/blog/) · [LinkedIn](https://linkedin.com/in/adamblansett) · [X](https://x.com/AdamBlansett) · [Email](mailto:Adam.Blansett@gmail.com)
 
 ---
 
@@ -15,6 +15,18 @@ I've spent 10+ years building and modernizing enterprise software in banking, he
 **Divinari.** A language-learning platform that brings together language study, cultural heritage, and faith-based learning. It pairs a Next.js web platform with Flutter mobile apps built with Riverpod and Clean Architecture on an offline-first data layer, with AI-assisted instruction from my self-hosted models plus Gemini.
 
 **OmniScreener.** A crypto analysis and paper-trading research platform. It pulls Coinbase market data and technical indicators, runs ML-assisted analysis, and tracks experiments so I can check how its calls actually turned out.
+
+## Free interactive engineering tools
+
+Client-side diagnostic and infrastructure calculators at [adamblansett.com/tools](https://adamblansett.com/tools/) (no signup or email gate):
+
+| Tool | What it calculates |
+|---|---|
+| [LLM GPU & VRAM Sizing Calculator](https://adamblansett.com/tools/llm-gpu-calculator/) | Model weights + KV-cache under concurrent users, GPU tier sizing, and Ollama vs. vLLM break-even |
+| [AI Token & GPU Cost Estimator](https://adamblansett.com/tools/ai-cost-calculator/) | Claude Sonnet 4.5, GPT-5, Gemini 2.5, DeepSeek V3.2, and prompt caching vs. self-hosted GPUs |
+| [RAG & Vector DB Cost Calculator](https://adamblansett.com/tools/rag-cost-calculator/) | Chunk footprints, `pgvector` HNSW index RAM, and PostgreSQL vs. managed vector DB hosting |
+| [App Rescue Scope & Risk Estimator](https://adamblansett.com/tools/app-rescue-estimator/) | Production risk score and targeted stabilization cost for Lovable, Cursor, Bolt, Replit & v0 MVPs |
+| [Production-Readiness Grader](https://adamblansett.com/tools/production-readiness-grader/) | 8-discipline self-audit across architecture, secrets governance, database migrations, and observability |
 
 ## Open-source AI platforms
 
@@ -77,4 +89,4 @@ All 10 MIT-licensed enterprise operations MVPs below are implemented on a shared
 
 ---
 
-Need help with a production problem, a new build, or private AI on your own infrastructure? [Book a free 30-minute call](https://adamblansett.com/book/) or try the [48-hour codebase audit portal](https://audit.adamblansett.com/).
+Need help rescuing a prototype, shipping a production build, or running private AI in your own VPC? [Book a free 30-minute call](https://adamblansett.com/book/), review [AI-Built App Rescue](https://adamblansett.com/rescue/), or start with a fixed-scope [48-Hour Codebase Audit ($2,500)](https://adamblansett.com/audit/).
