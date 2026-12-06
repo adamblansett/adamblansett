@@ -23,11 +23,11 @@ Zero-install tools and drop-in guardrails for AI coding agents and production de
 | Project | Install / Run | What it does |
 |---|---|---|
 | [production-skills](https://github.com/adamblansett/production-skills) | `npx skills add adamblansett/production-skills` | Drop-in Agent Skills for Supabase RLS, Stripe webhook idempotency, zero-downtime SQL migrations, LLM sizing, and verification gates |
-| [vibe-audit](https://github.com/adamblansett/vibe-audit) | `npx github:adamblansett/vibe-audit` | Zero-dep CLI & MCP server scanning Next.js, Vite, Supabase, and Stripe repos across 20 deterministic checks in `< 2s` |
-| [llm-infra-calc](https://github.com/adamblansett/llm-infra-calc) | `npx github:adamblansett/llm-infra-calc vram` | Open pricing/GPU registry, CLI & MCP server for LLM VRAM + KV-cache sizing, API break-even, and `pgvector` HNSW RAM |
-| [pg-migration-guard-mcp](https://github.com/adamblansett/pg-migration-guard-mcp) | `npx -p github:adamblansett/pg-migration-guard-mcp pg-migration-guard-mcp` | Zero-dep CLI & stdio MCP server for PostgreSQL zero-downtime migration linting (`PG-001`–`PG-012`), safe SQL rewrites, `EXPLAIN` indexing, and `pgvector` HNSW sizing |
-| [env-guard-mcp](https://github.com/adamblansett/env-guard-mcp) | `npx -p github:adamblansett/env-guard-mcp env-guard-mcp` | Zero-dep CLI & stdio MCP server auditing `.env` files, `.gitignore` coverage, client-bundle secret leaks (`ENV-001`–`ENV-010`), and `.env.example` drift with strict secret masking |
-| [ai-workforce-mcp](https://github.com/adamblansett/ai-workforce-mcp) | `npx -p github:adamblansett/ai-workforce-mcp ai-workforce-mcp` | Zero-dep CLI & stdio MCP gateway controlling all 17 self-hosted Phase 1–3 AI Workforce APIs with SSRF guards and HTTP `409` HITL approval interception |
+| [vibe-audit](https://github.com/adamblansett/vibe-audit) | `npx -y @adamblansett/vibe-audit` | Zero-dep CLI & MCP server scanning Next.js, Vite, Supabase, and Stripe repos across 20 deterministic checks in `< 2s` |
+| [llm-infra-calc](https://github.com/adamblansett/llm-infra-calc) | `npx -y @adamblansett/llm-infra-calc vram` | Open pricing/GPU registry, CLI & MCP server for LLM VRAM + KV-cache sizing, API break-even, and `pgvector` HNSW RAM |
+| [pg-migration-guard-mcp](https://github.com/adamblansett/pg-migration-guard-mcp) | `npx -y @adamblansett/pg-migration-guard-mcp --mcp` | Zero-dep CLI & stdio MCP server for PostgreSQL zero-downtime migration linting (`PG-001`–`PG-012`), safe SQL rewrites, `EXPLAIN` indexing, and `pgvector` HNSW sizing |
+| [env-guard-mcp](https://github.com/adamblansett/env-guard-mcp) | `npx -y @adamblansett/env-guard-mcp --mcp` | Zero-dep CLI & stdio MCP server auditing `.env` files, `.gitignore` coverage, client-bundle secret leaks (`ENV-001`–`ENV-010`), and `.env.example` drift with strict secret masking |
+| [ai-workforce-mcp](https://github.com/adamblansett/ai-workforce-mcp) | `npx -y @adamblansett/ai-workforce-mcp --mcp` | Zero-dep CLI & stdio MCP gateway controlling all 17 self-hosted Phase 1–3 AI Workforce APIs with SSRF guards and HTTP `409` HITL approval interception |
 
 ## Free interactive engineering tools
 
