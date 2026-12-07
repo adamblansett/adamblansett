@@ -40,7 +40,7 @@ Client-side diagnostic and infrastructure calculators at [adamblansett.com/tools
 | [RAG & Vector DB Cost Calculator](https://adamblansett.com/tools/rag-cost-calculator/) | Chunk footprints, `pgvector` HNSW index RAM, and PostgreSQL vs. managed vector DB hosting |
 | [App Rescue Scope & Risk Estimator](https://adamblansett.com/tools/app-rescue-estimator/) | Production risk score and targeted stabilization cost for Lovable, Cursor, Bolt, Replit & v0 MVPs |
 | [Production-Readiness Grader](https://adamblansett.com/tools/production-readiness-grader/) | 8-discipline self-audit across architecture, secrets governance, database migrations, and observability |
-| [Open-Source MCP Servers Hub](https://adamblansett.com/tools/mcp-servers/) | Copy-ready Claude Desktop, Cursor & Antigravity configurations for all 5 zero-dependency MCP servers |
+| [Open-Source MCP Servers Hub](https://adamblansett.com/tools/mcp-servers/) | Copy-ready Claude Desktop, Cursor & Antigravity configurations for all 9 stdio MCP servers |
 
 ## Open-source AI platforms
 
@@ -50,8 +50,8 @@ Self-hosted, privacy-first AI systems built around local open-weight models, PII
 
 | Project | What it does |
 |---|---|
-| [ai-paralegal](https://github.com/adamblansett/ai-paralegal) | Legal ops platform for OCR document ingestion, playbook contract review with Word Track Changes redlines, citation-backed research Q&A, PII/privilege guardrails, Bates stamping, and attorney review (FastAPI, pgvector, Celery, React) |
-| [ai-finance-ops](https://github.com/adamblansett/ai-finance-ops) | Self-hosted AI finance operations platform implementing PDF/CSV/JSON ingestion with SHA-256 dedup, 3-way PO/GR/invoice reconciliation, AP/AR settlement matching, 13-week cash flow & scenario modeling, expense auditing, and SHA-256 SOX audit chains behind Controller approval gates (FastAPI, pgvector, Redis, React) |
+| [ai-paralegal](https://github.com/adamblansett/ai-paralegal) | **v1.1.0** — Legal ops platform for OCR document ingestion, read-only SharePoint/S3 DMS connectors, playbook contract review with batch Track Changes `.docx` ZIP export behind attorney sign-off, citation-backed research Q&A, PII/privilege guardrails, and Bates stamping (FastAPI, pgvector, Celery, React) |
+| [ai-finance-ops](https://github.com/adamblansett/ai-finance-ops) | **v1.1.0** — Self-hosted AI finance operations platform with PDF/CSV/JSON ingestion, 3-way reconciliation, QuickBooks/NetSuite ERP journal exports, 13-week cash flow & variance alerts, expense auditing, and SHA-256 SOX audit chains behind Controller gates (FastAPI, pgvector, Redis, React) |
 | [ai-recruiter](https://github.com/adamblansett/ai-recruiter) | Job discovery, DNS-verified recruiter lookup, LLM fit evaluation, and Gmail outreach behind a human approval gate (FastAPI, Celery, React) |
 | [ai-hr-platform](https://github.com/adamblansett/ai-hr-platform) | Standalone HR microservice for full employee lifecycle operations (integrates with `ai-recruiter`), RAG policy Q&A, leave/benefits/LMS, expense auditing, and performance reviews (FastAPI, pgvector, React) |
 | [ai-customer-service](https://github.com/adamblansett/ai-customer-service) | Self-hosted AI contact center for inbound voice (Twilio/SIP/FreeSWITCH, sub-500ms barge-in) and web chat with human escalation (Next.js 16, Express) |
@@ -73,8 +73,8 @@ All MIT-licensed enterprise operations platforms below share a FastAPI / SQLAlch
 | Phase 2 | [ai-procurement-manager](https://github.com/adamblansett/ai-procurement-manager) | **MVP** — 8-family MSA/DPA/Order Form playbook contract diffing, P25/median/P75 SKU/SaaS pricing benchmarks, quote-to-PO budget validation with tiered approvals, and renewal deadline renegotiation workflows |
 | Phase 2 | [ai-localization-manager](https://github.com/adamblansett/ai-localization-manager) | **MVP** — Round-trip JSON/PO/Flutter ARB/Markdown catalog sync, `pgvector` semantic translation memory & DNT termbases, ICU/placeholder/HTML/RTL BiDi/formality QA, pseudo-localization, and CI missing-key release gates |
 | Phase 2 | [ai-data-governance](https://github.com/adamblansett/ai-data-governance) | **MVP** — Checksum-validated PII detection (`redact`/`mask`/`hash` + HKDF/Fernet vault `tokenize`/`detokenize`), Jaro-Winkler/Soundex undoable HITL record deduplication, E.164/USPS/ISO normalizers, and PostgreSQL schema hygiene audits |
-| Phase 3 | [ai-bookkeeper](https://github.com/adamblansett/ai-bookkeeper) | **MVP** — COA vendor-rule + local LLM transaction categorization & validated splits, deterministic/fuzzy receipt matching & missing-receipt reminders, `1099-NEC` (`$600`) & deductibility checks, double-entry trial balance tie-outs, and `409`-guarded CPA sign-off packs |
-| Phase 3 | [ai-soc-analyst](https://github.com/adamblansett/ai-soc-analyst) | **MVP** — SIEM/EDR/IdP alert normalization & false-positive suppression, entity-graph incident clustering, IOC extraction & MITRE ATT&CK mapping, cited timeline reconstruction, and `409`-gated containment playbooks with dry-run diffs |
+| Phase 3 | [ai-bookkeeper](https://github.com/adamblansett/ai-bookkeeper) | **v1.1.0** — OFX/QBO/Plaid bank-feed import with deduplication, receipt OCR pipeline & fuzzy matching, COA vendor-rule + local LLM categorization, `1099-NEC` (`$600`) checks, and `409`-guarded CPA workpapers |
+| Phase 3 | [ai-soc-analyst](https://github.com/adamblansett/ai-soc-analyst) | **v1.1.0** — SIEM/EDR/IdP alert normalization, STIX/TAXII 2.1 feed sync, Sigma rule evaluation (`SIGMA-001`..`SIGMA-004`), IOC & MITRE ATT&CK enrichment, cited timeline reconstruction, and `409`-gated containment playbooks |
 | Phase 3 | [ai-dba](https://github.com/adamblansett/ai-dba) | **MVP** — Slow-query `EXPLAIN` profiling with non-destructive `CREATE INDEX CONCURRENTLY` plans, static DDL lock-risk linting, blocking-tree & pool saturation diagnostics, WAL/bloat reliability drills, and `409`-gated HITL maintenance actions |
 | Phase 3 | [ai-property-ops](https://github.com/adamblansett/ai-property-ops) | **MVP** — Emergency/urgent/routine maintenance request triage, vendor quote comparison & work-order dispatch, lease renewal tracking behind a `409` HITL notice gate, and move-in/move-out turnover inspections |
 | Phase 3 | [ai-tech-writer](https://github.com/adamblansett/ai-tech-writer) | **MVP** — OpenAPI & changelog ingestion, code-vs-doc API drift detection with patch suggestions, deterministic Markdown style-guide linter, and `409`-gated HITL editorial PR publishing |
@@ -85,13 +85,13 @@ All MIT-licensed enterprise operations platforms below share a FastAPI / SQLAlch
 
 | Project | What it does |
 |---|---|
-| [llm-eval-toolkit](https://github.com/adamblansett/llm-eval-toolkit) | Local contract-based evaluation framework that tests AI outputs against expectations, catches regressions, and compares model or prompt changes |
+| [llm-eval-toolkit](https://github.com/adamblansett/llm-eval-toolkit) | Local contract-based evaluation CLI & stdio MCP server (`--mcp`, `v0.2.0`) that tests AI outputs against expectations, catches regressions, and compares model or prompt changes |
 | [ai-app-production-auditor](https://github.com/adamblansett/ai-app-production-auditor) | Offline CLI that audits web apps (especially AI-generated ones) for config issues, exposed secrets, missing quality checks, and deployment risks |
 | [frontend-backend-diagnostic](https://github.com/adamblansett/frontend-backend-diagnostic) | Diagnostic CLI that traces frontend/backend integration failures, including URL mismatches, CORS, auth, and contract drift |
 | [flutter-offline-first-starter](https://github.com/adamblansett/flutter-offline-first-starter) | Starter kit for Flutter apps (Drift/SQLite, Riverpod) that keep working offline and sync when the connection returns |
-| [webhook-reliability-workbench](https://github.com/adamblansett/webhook-reliability-workbench) | Captures, inspects, and replays webhooks locally; verifies HMAC signatures and simulates delivery failures |
-| [api-contract-tester](https://github.com/adamblansett/api-contract-tester) | CLI that validates HTTP APIs against explicit contracts, imports OpenAPI specs, and catches integration regressions |
-| [release-readiness-action](https://github.com/adamblansett/release-readiness-action) | GitHub Action ([Marketplace](https://github.com/marketplace/actions/release-readiness-action)) and CLI that checks structure, docs, local secrets, and dependencies before a release deploys |
+| [webhook-reliability-workbench](https://github.com/adamblansett/webhook-reliability-workbench) | Local-first webhook capture CLI & stdio MCP server (`--mcp`, `v0.2.0`); verifies HMAC/Ed25519 signatures, validates fixtures, and simulates delivery failures |
+| [api-contract-tester](https://github.com/adamblansett/api-contract-tester) | CLI & stdio MCP server (`--mcp`, `v0.3.0`) that validates HTTP APIs against explicit contracts, imports OpenAPI specs, and catches integration regressions |
+| [release-readiness-action](https://github.com/adamblansett/release-readiness-action) | GitHub Action ([Marketplace](https://github.com/marketplace/actions/release-readiness-action)), CLI, and stdio MCP server (`--mcp`, `v1.3.0`) checking structure, docs, local secrets, SARIF, and dependencies |
 
 ## Where I've worked
 
