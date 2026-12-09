@@ -26,6 +26,7 @@ Zero-install tools and drop-in guardrails for AI coding agents and production de
 | [vibe-audit](https://github.com/adamblansett/vibe-audit) | `npx -y @adamblansett/vibe-audit` | Zero-dep CLI & MCP server scanning Next.js, Vite, Supabase, and Stripe repos across 20 deterministic checks in `< 2s` |
 | [llm-infra-calc](https://github.com/adamblansett/llm-infra-calc) | `npx -y @adamblansett/llm-infra-calc vram` | Open pricing/GPU registry, CLI & MCP server for LLM VRAM + KV-cache sizing, API break-even, and `pgvector` HNSW RAM |
 | [pg-migration-guard-mcp](https://github.com/adamblansett/pg-migration-guard-mcp) | `npx -y @adamblansett/pg-migration-guard-mcp --mcp` | Zero-dep CLI & stdio MCP server for PostgreSQL zero-downtime migration linting (`PG-001`–`PG-012`), safe SQL rewrites, `EXPLAIN` indexing, and `pgvector` HNSW sizing |
+| [ai-dba-mcp](https://github.com/adamblansett/ai-dba-mcp) | `npx -y @adamblansett/ai-dba-mcp mcp` | Read-only PostgreSQL & MySQL incident triage, lock/blocking-tree analysis, `EXPLAIN (FORMAT JSON)` bottlenecks, index health (`DBA-001`–`DBA-012`), and read-only collection queries |
 | [env-guard-mcp](https://github.com/adamblansett/env-guard-mcp) | `npx -y @adamblansett/env-guard-mcp --mcp` | Zero-dep CLI & stdio MCP server auditing `.env` files, `.gitignore` coverage, client-bundle secret leaks (`ENV-001`–`ENV-010`), and `.env.example` drift with strict secret masking |
 | [ai-workforce-mcp](https://github.com/adamblansett/ai-workforce-mcp) | `npx -y @adamblansett/ai-workforce-mcp --mcp` | Zero-dep CLI & stdio MCP gateway controlling all 17 self-hosted Phase 1–3 AI Workforce APIs with SSRF guards and HTTP `409` HITL approval interception |
 
@@ -92,6 +93,34 @@ All MIT-licensed enterprise operations platforms below share a FastAPI / SQLAlch
 | [webhook-reliability-workbench](https://github.com/adamblansett/webhook-reliability-workbench) | Local-first webhook capture CLI & stdio MCP server (`--mcp`, `v0.2.0`); verifies HMAC/Ed25519 signatures, validates fixtures, and simulates delivery failures |
 | [api-contract-tester](https://github.com/adamblansett/api-contract-tester) | CLI & stdio MCP server (`--mcp`, `v0.3.0`) that validates HTTP APIs against explicit contracts, imports OpenAPI specs, and catches integration regressions |
 | [release-readiness-action](https://github.com/adamblansett/release-readiness-action) | GitHub Action ([Marketplace](https://github.com/marketplace/actions/release-readiness-action)), CLI, and stdio MCP server (`--mcp`, `v1.3.0`) checking structure, docs, local secrets, SARIF, and dependencies |
+| [queue-dlq-inspector](https://github.com/adamblansett/queue-dlq-inspector) | Multi-broker DLQ inspector (AWS SQS, RabbitMQ, Redis Streams, Apache Kafka DLT) with poison clustering, CSV export, safe replay planning, and retry-storm simulator |
+| [auth-session-hardener-check](https://github.com/adamblansett/auth-session-hardener-check) | Static auth/session config & `.env` auditor (`AUTH-001`–`AUTH-012`, SARIF 2.1.0) covering JWT, cookies, CORS, OAuth/OIDC PKCE, rate limiting, and JTI replay protection |
+| [local-llm-router-bench](https://github.com/adamblansett/local-llm-router-bench) | Local (Ollama) vs. hosted LLM routing policies, p50/p95/p99 latency, structured JSON adherence, GPU break-even volume calculator, and CSV benchmarking |
+| [drift-sync-conflict-bench](https://github.com/adamblansett/drift-sync-conflict-bench) | Seeded deterministic chaos simulator & Monte Carlo sweep benchmarking LWW, HLC, field-level merge, and vector-clock conflict detection |
+
+## Multi-framework TypeScript packages (Core + Thin Adapters)
+
+Zero-runtime-dependency strict TypeScript libraries exposing framework-agnostic cores plus optional subpath adapters for React, Next.js App Router, Vue 3, and Angular:
+
+| Package | Adapters / CLI | What it does |
+|---|---|---|
+| [typed-contract-fetch](https://github.com/adamblansett/typed-contract-fetch) | `.`, `./react`, `./next`, `./vue`, `./angular` | Runtime API contract validation (Standard Schema v1 + `c`), schema drift telemetry (`warn-drift` / `strict`), exponential backoff + jitter, and typed error boundaries |
+| [offline-sync-web](https://github.com/adamblansett/offline-sync-web) | `.`, `./react`, `./next`, `./vue`, `./angular` | Browser offline-first outbox (`IndexedDB`/Memory), mutation coalescing, DLQ retry/discard, cross-tab locks, and deterministic conflict resolution |
+| [next-rsc-boundary-guard](https://github.com/adamblansett/next-rsc-boundary-guard) | `.`, `./server-actions`, `next-rsc-guard` CLI | Static Next.js App Router scanner (`RSC-001`–`RSC-008`, SARIF 2.1.0, inline suppressions) + runtime serialization & guarded Server Action wrapper |
+| [ai-stream-guard](https://github.com/adamblansett/ai-stream-guard) | `.`, `./react`, `./next`, `./vue`, `./angular` | Prompt PII/secret & custom egress redaction, OpenAI/Anthropic SSE delta extractors, incremental JSON parsing, `maxOutputTokens` circuit breaker, and TTFT/cost telemetry |
+| [auth-session-shield](https://github.com/adamblansett/auth-session-shield) | `.`, `./react`, `./vue`, `./angular` | Frontend session state machine, safe JWT claim/expiry parser, single-flight cross-tab refresh & activity heartbeat, logout reasons, and client auth surface audit |
+
+## Laravel Composer packages (Packagist)
+
+Focused, Orchestra Testbench-verified Laravel 11 & 12 packages live on [Packagist](https://packagist.org/packages/adamblansett/):
+
+| Package | Install | What it does |
+|---|---|---|
+| [laravel-queue-dlq-guard](https://github.com/adamblansett/laravel-queue-dlq-guard) ([Packagist](https://packagist.org/packages/adamblansett/laravel-queue-dlq-guard)) | `composer require adamblansett/laravel-queue-dlq-guard` | Poison-job classification, safe rate-throttled replay (`--dry-run`, `--rate`), `queue:dlq:quarantine`, Prometheus metrics, and `/health` evaluator |
+| [laravel-ai-egress-guard](https://github.com/adamblansett/laravel-ai-egress-guard) ([Packagist](https://packagist.org/packages/adamblansett/laravel-ai-egress-guard)) | `composer require adamblansett/laravel-ai-egress-guard` | Outbound LLM HTTP middleware & `AiEgress` facade redacting/blocking secrets & PII while enforcing per-tenant token/USD budget caps |
+| [laravel-auth-surface-check](https://github.com/adamblansett/laravel-auth-surface-check) ([Packagist](https://packagist.org/packages/adamblansett/laravel-auth-surface-check)) | `composer require adamblansett/laravel-auth-surface-check` | Artisan + CI security scanner (`LAUTH-001`–`LAUTH-008`, SARIF 2.1.0, `--baseline`) for Sanctum TTLs, Blade `{!! !!}` sinks, mass assignment, CORS, and cookies |
+| [laravel-migration-lock-check](https://github.com/adamblansett/laravel-migration-lock-check) ([Packagist](https://packagist.org/packages/adamblansett/laravel-migration-lock-check)) | `composer require adamblansett/laravel-migration-lock-check` | Artisan + CI migration safety linter (`LMIG-001`–`LMIG-008`, SARIF 2.1.0, `--after=`) catching table rewrites, missing `lock_timeout`, unindexed FKs, and backfills |
+| [laravel-idempotent-webhooks](https://github.com/adamblansett/laravel-idempotent-webhooks) ([Packagist](https://packagist.org/packages/adamblansett/laravel-idempotent-webhooks)) | `composer require adamblansett/laravel-idempotent-webhooks` | Constant-time Stripe, GitHub, RevenueCat & HMAC signature verification, replay-window protection, atomic DB/Cache deduplication, and `webhooks:prune` |
 
 ## Where I've worked
 
