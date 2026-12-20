@@ -28,6 +28,7 @@ Zero-install tools and drop-in guardrails for AI coding agents and production de
 | [pg-migration-guard-mcp](https://github.com/adamblansett/pg-migration-guard-mcp) | `npx -y @adamblansett/pg-migration-guard-mcp --mcp` | Zero-dep CLI & stdio MCP server for PostgreSQL zero-downtime migration linting (`PG-001`–`PG-012`), safe SQL rewrites, `EXPLAIN` indexing, and `pgvector` HNSW sizing |
 | [ai-dba-mcp](https://github.com/adamblansett/ai-dba-mcp) ([npm](https://www.npmjs.com/package/@adamblansett/ai-dba-mcp)) | `npx -y @adamblansett/ai-dba-mcp mcp` | Read-only PostgreSQL & MySQL incident triage, lock/blocking-tree analysis, `EXPLAIN (FORMAT JSON)` bottlenecks, index health (`DBA-001`–`DBA-012`), and read-only collection queries |
 | [env-guard-mcp](https://github.com/adamblansett/env-guard-mcp) | `npx -y @adamblansett/env-guard-mcp --mcp` | Zero-dep CLI & stdio MCP server auditing `.env` files, `.gitignore` coverage, client-bundle secret leaks (`ENV-001`–`ENV-010`), and `.env.example` drift with strict secret masking |
+| [ai-security-brain](https://github.com/adamblansett/ai-security-brain) | `node mcp/bin/mcp.mjs` | Zero-dep stdio MCP server (6 tools) for AegisBrain knowledge graph queries, Dijkstra attack-path simulation, 5-agent investigations, dry-run patches (`409` HITL), and SHA-256 audit verification |
 | [ai-workforce-mcp](https://github.com/adamblansett/ai-workforce-mcp) | `npx -y @adamblansett/ai-workforce-mcp --mcp` | Zero-dep CLI & stdio MCP gateway controlling all 17 self-hosted Phase 1–3 AI Workforce APIs with SSRF guards and HTTP `409` HITL approval interception |
 
 ## Free interactive engineering tools
@@ -41,7 +42,8 @@ Client-side diagnostic and infrastructure calculators at [adamblansett.com/tools
 | [RAG & Vector DB Cost Calculator](https://adamblansett.com/tools/rag-cost-calculator/) | Chunk footprints, `pgvector` HNSW index RAM, and PostgreSQL vs. managed vector DB hosting |
 | [App Rescue Scope & Risk Estimator](https://adamblansett.com/tools/app-rescue-estimator/) | Production risk score and targeted stabilization cost for Lovable, Cursor, Bolt, Replit & v0 MVPs |
 | [Production-Readiness Grader](https://adamblansett.com/tools/production-readiness-grader/) | 8-discipline self-audit across architecture, secrets governance, database migrations, and observability |
-| [Open-Source MCP Servers Hub](https://adamblansett.com/tools/mcp-servers/) | Copy-ready Claude Desktop, Cursor & Antigravity configurations for all 10 stdio MCP servers |
+| [AI Security Brain & Attack-Path Simulator](https://adamblansett.com/tools/security-brain-simulator/) | Toggle IAM, MFA, public bucket, and repo secret findings to simulate live attack paths, choke points, compliance impacts, and dry-run Terraform/SCIM/PR patches |
+| [Open-Source MCP Servers Hub](https://adamblansett.com/tools/mcp-servers/) | Copy-ready Claude Desktop, Cursor & Antigravity configurations for all 11 stdio MCP servers |
 
 ## Open-source AI platforms
 
@@ -51,6 +53,7 @@ Self-hosted, privacy-first AI systems built around local open-weight models, PII
 
 | Project | What it does |
 |---|---|
+| [ai-security-brain](https://github.com/adamblansett/ai-security-brain) | **v0.1.0 (AegisBrain)** — Dual-mode AI IT Security Brain uniting SIEM, IAM/SCIM, cloud drift, repo secrets, and SOC 2/HIPAA/GDPR/NIST compliance in a PostgreSQL 16 + `pgvector` knowledge graph with Dijkstra attack-path simulation, 5-agent grounded investigations, dry-run Terraform/SCIM/PR patching (`409` HITL + SoD), local-first LLM/LoRA router, and 6-tool stdio MCP server |
 | [ai-paralegal](https://github.com/adamblansett/ai-paralegal) | **v1.1.0** — Legal ops platform for OCR document ingestion, read-only SharePoint/S3 DMS connectors, playbook contract review with batch Track Changes `.docx` ZIP export behind attorney sign-off, citation-backed research Q&A, PII/privilege guardrails, and Bates stamping (FastAPI, pgvector, Celery, React) |
 | [ai-finance-ops](https://github.com/adamblansett/ai-finance-ops) | **v1.1.0** — Self-hosted AI finance operations platform with PDF/CSV/JSON ingestion, 3-way reconciliation, QuickBooks/NetSuite ERP journal exports, 13-week cash flow & variance alerts, expense auditing, and SHA-256 SOX audit chains behind Controller gates (FastAPI, pgvector, Redis, React) |
 | [ai-recruiter](https://github.com/adamblansett/ai-recruiter) | Job discovery, DNS-verified recruiter lookup, LLM fit evaluation, and Gmail outreach behind a human approval gate (FastAPI, Celery, React) |
