@@ -145,3 +145,9 @@ Focused, Orchestra Testbench-verified Laravel 11 & 12 packages (`v0.2.0` release
 ---
 
 Need help rescuing a prototype, shipping a production build, or running private AI in your own VPC? [Book a free 30-minute call](https://adamblansett.com/book/), review [AI-Built App Rescue](https://adamblansett.com/rescue/), or start with a fixed-scope [48-Hour Codebase Audit ($2,500)](https://adamblansett.com/audit/).
+
+---
+
+## Legal & Open-Source Disclaimer
+
+All open-source software, AI platforms, MCP servers, diagnostic tools, and documentation linked from this profile are provided **"as is"**, without warranty of any kind, under each repository's respective open-source license. AI-generated outputs, audits, estimates, and operational recommendations do not constitute legal, financial, tax, accounting, insurance, employment, security, or regulatory compliance advice and must be independently reviewed by qualified professionals before production use or reliance.
